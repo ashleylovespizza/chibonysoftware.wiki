@@ -10,7 +10,7 @@
 # General Best Practices
 
 Todo!
-Styleguides
-Sublime plugins
-Terminal plugins - zsh / iTerm
-Bash profiles?
+- Styleguides
+- Sublime plugins
+- Terminal plugins - zsh / iTerm
+- Bash profiles?
